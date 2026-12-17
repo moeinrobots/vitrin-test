@@ -1,0 +1,427 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="prepare_call_audio">♫ آماده‌سازی صدای تماس</string>
+    <string name="app_name">استودیوی صدا</string>
+    <string name="ui_this_file_contains_no_audio">این فایل هیچ صدایی ندارد.</string>
+    <string name="ui_no_wav_audio_data_found">داده صوتی WAV پیدا نشد.</string>
+    <string name="ui_unprocessed_audio">صدای خام</string>
+    <string name="ui_voice_recognition_input">ورودی تشخیص گفتار</string>
+    <string name="ui_the_download_server_returned_http">سرور دانلود پاسخ HTTP %1$s برگرداند.</string>
+    <string name="ui_stopped">متوقف شد</string>
+    <string name="ui_is_damaged_checksum_mismatch">فایل %1$s خراب است؛ مقدار checksum مطابقت ندارد.</string>
+    <string name="ui_could_not_save">ذخیره %1$s ممکن نشد.</string>
+    <string name="ui_default_output">خروجی پیش‌فرض</string>
+    <string name="ui_speaker">بلندگو</string>
+    <string name="ui_earpiece_hold_the_phone_to_your_ear">بلندگوی مکالمه؛ گوشی را کنار گوش بگیرید</string>
+    <string name="ui_bluetooth">بلوتوث %1$s</string>
+    <string name="ui_headphones">هدفون %1$s</string>
+    <string name="ui_could_not_open_the_microphone">باز کردن میکروفون ممکن نشد.</string>
+    <string name="ui_live_conversion">تبدیل زنده صدا</string>
+    <string name="ui_virtual_microphone_status_and_stop_control">وضعیت میکروفون مجازی و دکمه توقف</string>
+    <string name="ui_live_conversion_running">تبدیل زنده در حال اجراست</string>
+    <string name="ui_virtual_mic_waiting_for_input">میکروفون مجازی · در انتظار ورودی</string>
+    <string name="ui_virtual_mic_converting">میکروفون مجازی · در حال تبدیل</string>
+    <string name="ui_virtual_mic_buffering">میکروفون مجازی · در حال آماده‌سازی صدا</string>
+    <string name="ui_virtual_mic_stopping">میکروفون مجازی · در حال توقف</string>
+    <string name="ui_virtual_mic_check_connection">میکروفون مجازی · اتصال را بررسی کنید</string>
+    <string name="ui_virtual_mic_preparing">میکروفون مجازی · در حال آماده‌سازی</string>
+    <string name="ui_selected_app">برنامه انتخاب‌شده</string>
+    <string name="ui_all_apps">همه برنامه‌ها</string>
+    <string name="ui_other_profile"> · نمایه دیگر</string>
+    <string name="ui_converting_and_playing_your_microphone_audio">صدای میکروفون شما در حال تبدیل و پخش است</string>
+    <string name="ui_connects_automatically_when_an_app_uses_the">هنگامی که برنامه‌ای از میکروفون استفاده کند، اتصال خودکار برقرار می‌شود.</string>
+    <string name="ui_audio_will_resume_when_converted_sound_is">پس از آماده‌شدن صدای تبدیل‌شده، پخش ادامه پیدا می‌کند.</string>
+    <string name="ui_sending_converted_voice">%1$s · در حال ارسال صدای تبدیل‌شده</string>
+    <string name="ui_restoring_the_original_microphone">در حال بازگرداندن میکروفون اصلی.</string>
+    <string name="ui_tap_to_check_the_connection">برای بررسی اتصال ضربه بزنید.</string>
+    <string name="ui_loading_your_voice_model">در حال بارگذاری مدل صدای شما.</string>
+    <string name="ui_voice">%1$s
+%2$s · صدا: %3$s</string>
+    <string name="ui_stop">توقف</string>
+    <string name="ui_record">ضبط</string>
+    <string name="ui_turn_off_the_virtual_microphone_first">ابتدا میکروفون مجازی را خاموش کنید.</string>
+    <string name="ui_stop_live_conversion_before_recording">پیش از ضبط، تبدیل زنده را متوقف کنید.</string>
+    <string name="ui_recording">در حال ضبط…</string>
+    <string name="ui_input_tap_again_to_stop">ورودی: %1$s · برای توقف دوباره ضربه بزنید</string>
+    <string name="ui_the_recording_is_too_short">مدت ضبط خیلی کوتاه است.</string>
+    <string name="ui_recording_2">ضبط_</string>
+    <string name="ui_tap_or_drag_the_waveform_to_seek">برای جابه‌جایی در صدا، روی شکل موج ضربه بزنید یا آن را بکشید.</string>
+    <string name="ui_no_recordings_yet">هنوز صدایی ضبط نشده است</string>
+    <string name="ui_could_not_open">باز کردن ممکن نشد: %1$s</string>
+    <string name="ui_delete_this_recording">این فایل ضبط‌شده حذف شود؟</string>
+    <string name="ui_delete">حذف</string>
+    <string name="ui_cancel">لغو</string>
+    <string name="ui_semitones">۰ نیم‌پرده</string>
+    <string name="ui_semitones_2">%1$+d نیم‌پرده</string>
+    <string name="ui_saved_to_music_voicestudio">در پوشه Music/VoiceStudio ذخیره شد</string>
+    <string name="ui_low_pitch_protection_strength">محافظت از صدای بم · شدت</string>
+    <string name="ui_off">۱ = خاموش</string>
+    <string name="ui_low_pitch_protection_threshold">محافظت از صدای بم · آستانه</string>
+    <string name="ui_high_pitch_protection_strength">محافظت از صدای زیر · شدت</string>
+    <string name="ui_high_pitch_protection_threshold">محافظت از صدای زیر · آستانه</string>
+    <string name="ui_intonation_expansion_strength">گسترش آهنگ گفتار · شدت</string>
+    <string name="ui_">×</string>
+    <string name="ui__2">۱×</string>
+    <string name="ui__3">۱٫۵×</string>
+    <string name="ui_volume_envelope">پوش حجم صدا</string>
+    <string name="ui_follow_input">پیروی از ورودی</string>
+    <string name="ui_follow_conversion">پیروی از صدای تبدیل‌شده</string>
+    <string name="ui_preserve_breath_and_consonants">حفظ صدای نفس و حروف بی‌صدا</string>
+    <string name="ui_expand_intonation">گسترش آهنگ گفتار</string>
+    <string name="ui_advanced_settings">▾  تنظیمات پیشرفته</string>
+    <string name="ui_advanced_settings_2">▸  تنظیمات پیشرفته</string>
+    <string name="ui_for_settings_marked_off_values_further_from">در گزینه‌هایی که «۱ = خاموش» دارند، دورتر شدن مقدار از ۱ اثر را بیشتر می‌کند. تغییرات بلافاصله برای مدل انتخاب‌شده ذخیره می‌شوند.</string>
+    <string name="ui_saved_to">در %1$s ذخیره شد</string>
+    <string name="ui_imported">وارد شد: </string>
+    <string name="ui_ready">آماده</string>
+    <string name="ui_models_needed">مدل‌ها لازم‌اند</string>
+    <string name="ui_hubert_for_npu_faster_live_conversion_mb">HuBERT برای NPU (تبدیل زنده سریع‌تر، %1$.0f مگابایت؛ اتصال Wi‑Fi پیشنهاد می‌شود)</string>
+    <string name="ui_shared_models_hubert_and_rmvpe_one_time">مدل‌های مشترک HuBERT و RMVPE (دانلود یک‌باره %1$.0f مگابایت؛ اتصال Wi‑Fi پیشنهاد می‌شود)</string>
+    <string name="ui_to_add_a_voice_use_import_to">برای افزودن صدا، از «وارد کردن» استفاده کنید و پوشه یا فایل ZIP ساخته‌شده با مبدل را انتخاب کنید.</string>
+    <string name="ui_use_import_to_select_a_model_folder">با گزینه «وارد کردن»، پوشه مدل یا فایل ZIP را انتخاب کنید.
+</string>
+    <string name="ui_shared_models_hubert_onnx_and_rmvpe_onnx">· مدل‌های مشترک hubert.onnx و rmvpe.onnx لازم‌اند؛ یک‌بار از گزینه «دانلود» بالا دریافتشان کنید.
+</string>
+    <string name="ui_voice_model_name_enc_onnx_name_dec">· مدل صدا: فایل‌های &lt;نام&gt;.enc.onnx و &lt;نام&gt;.dec.onnx به‌همراه settings.json
+</string>
+    <string name="ui_stop_2">توقف</string>
+    <string name="ui_download">دانلود</string>
+    <string name="ui_shared_models_downloaded">مدل‌های مشترک دانلود شدند.</string>
+    <string name="ui_download_stopped_tap_again_to_download_the">دانلود متوقف شد. برای دریافت فایل‌های باقی‌مانده دوباره ضربه بزنید.</string>
+    <string name="ui_could_not_download_shared_models_copy_hubert">دانلود مدل‌های مشترک ممکن نشد: %1$s
+فایل‌های hubert.onnx و rmvpe.onnx را در مسیر %2$s کپی کنید. </string>
+    <string name="ui_you_can_create_these_files_with_the">می‌توانید این فایل‌ها را با مبدل رایانه (rvc2phone --common) بسازید.</string>
+    <string name="ui_original">صدای اصلی · %1$s</string>
+    <string name="ui_converting">در حال تبدیل…</string>
+    <string name="ui_preparing_npu_the_first_run_may_take">در حال آماده‌سازی NPU… اجرای اول ممکن است کمی طول بکشد.</string>
+    <string name="ui_loading_model">در حال بارگذاری مدل…</string>
+    <string name="ui_conversion_failed">تبدیل ناموفق بود: %1$s</string>
+    <string name="ui_convert">تبدیل</string>
+    <string name="ui_converted">صدای تبدیل‌شده · %1$s</string>
+    <string name="ui_converted_s_of_audio_in_s">%1$.1f ثانیه صدا در %2$.1f ثانیه تبدیل شد · %3$s%4$s</string>
+    <string name="ui_front_end_decoder">بخش پردازش اولیه %1$s · رمزگشا %2$s</string>
+    <string name="ui_model_loading_s"> · بارگذاری مدل %1$.0f ثانیه</string>
+    <string name="ui_share">اشتراک‌گذاری</string>
+    <string name="ui_import_model">وارد کردن مدل</string>
+    <string name="ui_choose_folder">انتخاب پوشه</string>
+    <string name="ui_choose_zip_file">انتخاب فایل ZIP</string>
+    <string name="ui_model">مدل</string>
+    <string name="ui_not_found">%1$s پیدا نشد</string>
+    <string name="ui_no_voice_model_enc_onnx_dec_onnx">مدل صدا (.enc.onnx و .dec.onnx) یا مدل‌های مشترک (hubert.onnx و rmvpe.onnx) پیدا نشدند.</string>
+    <string name="ui_model_name">نام مدل</string>
+    <string name="ui_import">وارد کردن</string>
+    <string name="ui_importing">در حال وارد کردن (%1$s/%2$s): %3$s…</string>
+    <string name="ui_model_enc_onnx_is_missing">فایل model.enc.onnx وجود ندارد.</string>
+    <string name="ui_imported_model">مدل %1$s وارد شد</string>
+    <string name="ui_shared_models_imported">مدل‌های مشترک وارد شدند.</string>
+    <string name="ui_import_failed">وارد کردن ناموفق بود: %1$s</string>
+    <string name="ui_front_end">بخش پردازش اولیه </string>
+    <string name="ui_integer_npu_decoder_bit">%1$s · رمزگشای عددصحیح NPU (۸/۱۶ بیت)</string>
+    <string name="ui_bit_npu_decoder_may_sound_rough">%1$s · رمزگشای ۱۶ بیتی NPU (ممکن است صدا ناصاف باشد)</string>
+    <string name="ui_bit_cpu_decoder">%1$s · رمزگشای ۳۲ بیتی CPU</string>
+    <string name="ui_bit_gpu_decoder">%1$s · رمزگشای ۳۲ بیتی GPU</string>
+    <string name="ui_no_integer_npu_decoder_file_for_this"> (برای این صدا فایل رمزگشای عددصحیح NPU وجود ندارد)</string>
+    <string name="ui_front_end_npu_decoder_npu_cpu">پردازش اولیه با NPU · رمزگشا با NPU+CPU</string>
+    <string name="ui_compute_devices_app_wide_settings">دستگاه‌های پردازشی · تنظیمات کلی برنامه</string>
+    <string name="ui_recommended">پیشنهادی</string>
+    <string name="ui_all_bit">همه با دقت ۳۲ بیتی</string>
+    <string name="ui_custom">سفارشی</string>
+    <string name="ui_front_end_hubert_pitch_encoder">پردازش اولیه (HuBERT · زیر و بمی · رمزگذار)</string>
+    <string name="ui_decoder_generates_audio">رمزگشا (تولیدکننده صدا)</string>
+    <string name="ui_integer_npu">NPU عددصحیح</string>
+    <string name="ui_bit_npu">NPU شانزده‌بیتی</string>
+    <string name="ui_cpu_threads">رشته‌های پردازشی CPU</string>
+    <string name="ui_device_settings_apply_to_the_next_file">تنظیمات دستگاه از تبدیل فایل یا تبدیل زنده بعدی اعمال می‌شوند. میکروفون مجازی از تنظیمات جداگانه و آزمایش‌شده خودش استفاده می‌کند.</string>
+    <string name="ui_diagnostics">گزارش عیب‌یابی</string>
+    <string name="ui_save_live_diagnostics_and_the_latest_live">گزارش‌های عیب‌یابی و آخرین ضبط زنده را در پوشه VoiceStudio در Downloads ذخیره کنید تا بتوانید در رایانه بررسی کنید.</string>
+    <string name="ui_export_diagnostics">خروجی گزارش عیب‌یابی</string>
+    <string name="ui_app_folder_version">پوشه برنامه: %1$s
+نسخه %2$s</string>
+    <string name="ui_uses_the_cpu_for_the_front_end">برای پردازش اولیه از CPU و برای رمزگشا از GPU یا CPU با دقت ۳۲ بیتی استفاده می‌کند. سرعت به دستگاه بستگی دارد.</string>
+    <string name="ui_choose_devices_for_file_and_live_conversion">دستگاه‌های پردازش فایل و صدای زنده را انتخاب کنید. شتاب‌دهنده‌های در دسترس‌نبودنی با CPU جایگزین می‌شوند. رمزگشای ۱۶ بیتی NPU برای مقایسه است.</string>
+    <string name="ui_uses_npu_gpu_or_cpu_based_on">با توجه به دستگاه از NPU، GPU یا CPU استفاده می‌کند. اگر شتاب‌دهنده‌ای کار نکند، پردازش به CPU برمی‌گردد. سرعت تبدیل زنده به دستگاه بستگی دارد.</string>
+    <string name="ui_current_voice">صدای فعلی %1$s: %2$s</string>
+    <string name="ui_web_calls_desktop_browser">تماس‌های وب · مرورگر دسکتاپ</string>
+    <string name="ui_start_live_conversion_then_connect_your_converted">ابتدا تبدیل زنده را شروع کنید، سپس صدای تبدیل‌شده را به یک وب‌سایت وصل کنید. نیازی به Shizuku نیست.</string>
+    <string name="ui_send_your_voice_to_other_apps">ارسال صدای شما به برنامه‌های دیگر</string>
+    <string name="ui_virtual_mic_optional_shizuku_connection_no_time">میکروفون مجازی · اتصال اختیاری Shizuku · بدون محدودیت زمانی</string>
+    <string name="ui_open_virtual_mic">باز کردن میکروفون مجازی</string>
+    <string name="ui_stop_the_current_recording_or_conversion_first">ابتدا ضبط یا تبدیل در حال اجرا را متوقف کنید.</string>
+    <string name="ui_voice_changes_apply_instantly">صدا · تغییرات فوراً اعمال می‌شوند</string>
+    <string name="ui_output_gain">بلندی صدای خروجی</string>
+    <string name="ui_pitch_relative_to_your_voice">زیر و بمی · نسبت به صدای شما</string>
+    <string name="ui_formant_voice_texture">فرمنت · بافت صدا</string>
+    <string name="ui_advanced_settings_apply_on_next_start">▾  تنظیمات پیشرفته · از اجرای بعدی اعمال می‌شود</string>
+    <string name="ui_advanced_settings_apply_on_next_start_2">▸  تنظیمات پیشرفته · از اجرای بعدی اعمال می‌شود</string>
+    <string name="ui_s">%1$.2f ثانیه</string>
+    <string name="ui_block_audio_converted_per_step">بازه پردازش · مقدار صدای تبدیل‌شده در هر مرحله</string>
+    <string name="ui_faster">۰٫۱۵ سریع‌تر</string>
+    <string name="ui_more_headroom">۰٫۵۰ فضای پردازشی بیشتر</string>
+    <string name="ui_crossfade">هم‌پوشانی و ادغام صدا</string>
+    <string name="ui_output_buffer_reduce_dropouts">بافر خروجی · کاهش قطعی صدا</string>
+    <string name="ui_silence_threshold">آستانه سکوت</string>
+    <string name="ui_split_decoder_npu_bit_cpu">تقسیم رمزگشا (NPU + CPU با دقت ۳۲ بیت)</string>
+    <string name="ui_can_sound_smoother_but_is_slower_needs">ممکن است صدای نرم‌تری تولید کند، اما کندتر است و به بازه‌ای دست‌کم ۰٫۴ ثانیه‌ای نیاز دارد.</string>
+    <string name="ui_play_through_speaker">پخش از بلندگو</string>
+    <string name="ui_converted_audio_may_feed_back_into_the">ممکن است صدای تبدیل‌شده دوباره وارد میکروفون شود.</string>
+    <string name="ui_bypass_conversion_diagnostics">عبور بدون تبدیل (عیب‌یابی)</string>
+    <string name="ui_play_the_original_mic_audio_without_the">صدای اصلی میکروفون را بدون استفاده از مدل پخش می‌کند.</string>
+    <string name="ui_save_diagnostics_and_the_latest_live_recording">گزارش‌های عیب‌یابی و آخرین ضبط زنده را در پوشه VoiceStudio در Downloads ذخیره کنید تا بتوانید در رایانه بررسی کنید.</string>
+    <string name="ui_select_a_voice_model_on_the_convert">ابتدا در زبانه «تبدیل»، یک مدل صدا انتخاب کنید.</string>
+    <string name="ui_shared_models_hubert_and_rmvpe_are_required">مدل‌های مشترک HuBERT و RMVPE لازم‌اند. در تنظیمات گزینه «دانلود» را بزنید.</string>
+    <string name="ui_stop_recording_first">ابتدا ضبط را متوقف کنید.</string>
+    <string name="ui_wait_for_conversion_to_finish">منتظر بمانید تا تبدیل تمام شود.</string>
+    <string name="ui_preparing">در حال آماده‌سازی…</string>
+    <string name="ui_preparing_model_the_first_run_may_take">در حال آماده‌سازی مدل… اجرای اول ممکن است کمی طول بکشد.</string>
+    <string name="ui_warming_up">در حال گرم‌شدن…</string>
+    <string name="ui_could_not_start">شروع ممکن نشد: %1$s</string>
+    <string name="ui_stopping">در حال توقف…</string>
+    <string name="ui_saved_to_record_s">در پوشه ضبط ذخیره شد: %1$s (%2$.1f ثانیه)</string>
+    <string name="ui_saved_files_to_downloads_voicestudio_live">%2$s فایل در live_%1$s ذخیره شد (Downloads ← VoiceStudio)</string>
+    <string name="ui_normal">عادی</string>
+    <string name="ui_slightly_warm">کمی گرم</string>
+    <string name="ui_warm">گرم</string>
+    <string name="ui_hot_may_slow_down">داغ؛ ممکن است سرعت کاهش یابد</string>
+    <string name="ui_very_hot">بسیار داغ</string>
+    <string name="ui_critical">بحرانی</string>
+    <string name="ui_near_shutdown">نزدیک به خاموشی</string>
+    <string name="ui_stopped_2">متوقف شد: %1$s</string>
+    <string name="ui_automatic_compute_selection">انتخاب خودکار دستگاه پردازش</string>
+    <string name="ui_no_model">بدون مدل</string>
+    <string name="ui_block_s">بازه %1$.2f ثانیه</string>
+    <string name="ui_bypass_diagnostics"> · عبور بدون تبدیل (عیب‌یابی)</string>
+    <string name="ui_output">
+خروجی: %1$s</string>
+    <string name="ui_top_microphone_bottom_converted_voice">
+بالا: میکروفون · پایین: صدای تبدیل‌شده</string>
+    <string name="ui_start">شروع</string>
+    <string name="ui_stop_3">■ توقف</string>
+    <string name="ui_record_2">● ضبط</string>
+    <string name="ui_step_ms_block_ms_peak_est_latency">مرحله %1$.0f میلی‌ثانیه / بازه %2$.0f میلی‌ثانیه (%3$.0f%%) · اوج %4$.0f
+تأخیر تخمینی %5$.2f ثانیه · قطعی‌ها %6$d · ردشده‌ها %7$d%8$s
+اوج ورودی %9$.0f دسی‌بل · اوج خروجی %10$.0f دسی‌بل%11$s · دما %12$s</string>
+    <string name="ui_buffer_s"> · بافر +%1$.2f ثانیه</string>
+    <string name="ui_clipped"> (بُرش صدا %1$s)</string>
+    <string name="ui_conversion_is_not_keeping_up_increase_the">سرعت تبدیل کافی نیست. اندازه بازه پردازش را افزایش دهید یا از تبدیل فایل استفاده کنید.</string>
+    <string name="ui_conversion_continues_with_the_screen_off_you">تبدیل با خاموش‌شدن صفحه ادامه پیدا می‌کند. می‌توانید آن را از اعلان برنامه نیز متوقف کنید.</string>
+    <string name="ui_use_headphones_without_headphones_audio_plays_through">از هدفون استفاده کنید. بدون هدفون، صدا از بلندگوی مکالمه پخش می‌شود.</string>
+    <string name="ui_microphone_permission_is_required_to_record">برای ضبط صدا باید اجازه دسترسی به میکروفون را بدهید.</string>
+    <string name="ui_microphone_permission_is_required_for_live_conversion">برای تبدیل زنده باید اجازه دسترسی به میکروفون را بدهید.</string>
+    <string name="ui_could_not_read_folder">خواندن پوشه ممکن نشد: %1$s</string>
+    <string name="ui_could_not_read_zip">خواندن فایل ZIP ممکن نشد: %1$s</string>
+    <string name="ui_reading_file">در حال خواندن فایل…</string>
+    <string name="ui_file">فایل</string>
+    <string name="ui_could_not_read_file">خواندن فایل ممکن نشد: %1$s</string>
+    <string name="ui_could_not_open_ncnn_decoder">باز کردن رمزگشای ncnn ممکن نشد (%1$s).</string>
+    <string name="ui_ncnn_decoder_failed">رمزگشای ncnn با خطا روبه‌رو شد.</string>
+    <string name="ui_switched_to_cpu">%1$s به CPU منتقل شد</string>
+    <string name="ui_decoder">رمزگشا</string>
+    <string name="ui_feature_extraction">استخراج ویژگی‌ها</string>
+    <string name="ui_pitch">زیر و بمی صدا</string>
+    <string name="ui_encoder">رمزگذار</string>
+    <string name="ui_decoder_front">بخش ابتدایی رمزگشا</string>
+    <string name="ui_decoder_back">بخش پایانی رمزگشا</string>
+    <string name="ui_decoder_unavailable">رمزگشا در دسترس نیست</string>
+    <string name="ui_allow_voice_studio_in_shizuku">اجازه دسترسی Voice Studio را در Shizuku فعال کنید.</string>
+    <string name="ui_back">بازگشت</string>
+    <string name="ui_checking_connection">در حال بررسی اتصال</string>
+    <string name="ui_shizuku_connection_status_tap_to_open_shizuku">وضعیت اتصال Shizuku. برای باز کردن Shizuku ضربه بزنید.</string>
+    <string name="ui_virtual_microphone">میکروفون مجازی</string>
+    <string name="ui_send_your_converted_voice_to_other_apps">ارسال صدای تبدیل‌شده شما به برنامه‌های دیگر.</string>
+    <string name="ui_status_notifications_are_off_tap_to_enable">اعلان‌های وضعیت خاموش‌اند · برای فعال‌سازی ضربه بزنید</string>
+    <string name="ui_ready_to_start">آماده شروع</string>
+    <string name="ui_choose_an_app_and_voice_then_turn">یک برنامه و صدا انتخاب کنید، سپس میکروفون را روشن کنید.</string>
+    <string name="ui_mic_input">ورودی میکروفون</string>
+    <string name="ui_converted_output">خروجی تبدیل‌شده</string>
+    <string name="ui_replace_input_for_all_apps">جایگزینی ورودی میکروفون در همه برنامه‌ها</string>
+    <string name="ui_destination_app">برنامه مقصد</string>
+    <string name="ui_choose_destination_app">انتخاب برنامه مقصد</string>
+    <string name="ui_choose_app">انتخاب برنامه</string>
+    <string name="ui_change">تغییر ›</string>
+    <string name="ui_secure_folder_other_profile">پوشه امن / نمایه دیگر</string>
+    <string name="ui_voice_model">مدل صدا</string>
+    <string name="ui_choose_voice">انتخاب صدا</string>
+    <string name="ui_uses_the_saved_pitch_and_formant_settings">از تنظیمات ذخیره‌شده زیر و بمی و فرمنت استفاده می‌کند.</string>
+    <string name="ui_show_processing_details">نمایش جزئیات پردازش  ▾</string>
+    <string name="ui_hide_processing_details">پنهان‌کردن جزئیات پردازش  ▴</string>
+    <string name="ui_start_virtual_mic">روشن‌کردن میکروفون مجازی</string>
+    <string name="ui_open_selected_app">باز کردن برنامه انتخاب‌شده</string>
+    <string name="ui_open_secure_folder_yourself_then_open_the">ابتدا پوشه امن را خودتان باز کنید، سپس برنامه انتخاب‌شده را اجرا کنید.</string>
+    <string name="ui_no_time_limit_stop_to_restore_the">بدون محدودیت زمانی · برای بازگرداندن میکروفون اصلی توقف را بزنید</string>
+    <string name="ui_includes_secure_folder_supported_mic_inputs">شامل پوشه امن · ورودی‌های میکروفون پشتیبانی‌شده</string>
+    <string name="ui_other_profile_active_input_required">نمایه دیگر · باید ورودی فعال باشد</string>
+    <string name="ui_tested_on_this_device">قبلاً روی S23+ آزمایش شده است</string>
+    <string name="ui_compatibility_not_verified">سازگاری تأیید نشده است</string>
+    <string name="ui_add_a_model_first">ابتدا یک مدل اضافه کنید</string>
+    <string name="ui_send_converted_input_without_choosing_an_app">ارسال ورودی تبدیل‌شده بدون انتخاب برنامه. Voice Studio مستثناست. تماس‌های سیم‌کارتی و ورودی بلوتوث تأیید نشده‌اند.</string>
+    <string name="ui_start_a_call_or_recording_in_that">ابتدا در آن نمایه یک تماس یا ضبط را شروع کنید. همان برنامه باید در نمایه اصلی نیز نصب شده باشد.</string>
+    <string name="ui_connect_to_an_app_installed_in_the">به برنامه‌ای که در نمایه فعلی نصب شده است وصل شوید.</string>
+    <string name="ui_go_to_home_screen">رفتن به صفحه اصلی</string>
+    <string name="ui_open_app_in_secure_folder_yourself">برنامه را خودتان در پوشه امن باز کنید</string>
+    <string name="ui_open">باز کردن %1$s</string>
+    <string name="ui_loading_the_app_list_try_again_in">فهرست برنامه‌ها در حال بارگذاری است. لحظه‌ای دیگر دوباره تلاش کنید.</string>
+    <string name="ui_search_app_name_or_package">جست‌وجوی نام برنامه یا بسته</string>
+    <string name="ui_choose_an_installed_app_input_compatibility_varies">یک برنامه نصب‌شده انتخاب کنید. سازگاری ورودی میکروفون به برنامه بستگی دارد.</string>
+    <string name="ui_tested_in_the_main_profile">در نمایه اصلی S23+ آزمایش شده است</string>
+    <string name="ui_uses_microphone_not_verified">از میکروفون استفاده می‌کند · تأیید نشده</string>
+    <string name="ui_close">بستن</string>
+    <string name="ui_add_a_model_on_the_convert_tab">ابتدا در زبانه «تبدیل» یک مدل اضافه کنید.</string>
+    <string name="ui_could_not_open_the_app_check_that">باز کردن برنامه ممکن نشد. بررسی کنید که نصب شده باشد.</string>
+    <string name="ui_shizuku_connected">Shizuku متصل است</string>
+    <string name="ui_shizuku_approval_needed">تأیید دسترسی Shizuku لازم است</string>
+    <string name="ui_connect_shizuku">اتصال به Shizuku</string>
+    <string name="ui_check_connection">بررسی اتصال</string>
+    <string name="ui_stopping_the_microphone">در حال متوقف‌کردن میکروفون</string>
+    <string name="ui_preparing_audio">در حال آماده‌سازی صدا</string>
+    <string name="ui_sending_your_voice">در حال ارسال صدای شما</string>
+    <string name="ui_waiting_for_microphone_input">در انتظار ورودی میکروفون</string>
+    <string name="ui_preparing_your_voice">در حال آماده‌سازی صدای شما</string>
+    <string name="ui_connect_to_shizuku_first">ابتدا به Shizuku وصل شوید</string>
+    <string name="ui_restoring_the_original_microphone_2">در حال بازگرداندن میکروفون اصلی.</string>
+    <string name="ui_audio_resumes_when_converted_sound_is_ready">پس از آماده‌شدن صدای تبدیل‌شده، پخش از سر گرفته می‌شود.</string>
+    <string name="ui_sending_converted_input_to_apps_using_the">ورودی تبدیل‌شده به برنامه‌هایی که از میکروفون استفاده می‌کنند ارسال می‌شود.</string>
+    <string name="ui_sending_converted_input_to">ورودی تبدیل‌شده به %1$s%2$s ارسال می‌شود.</string>
+    <string name="ui_waiting_without_a_time_limit_start_a">بدون محدودیت زمانی در انتظار می‌ماند. برای اتصال خودکار، در یک برنامه تماس یا ضبط را شروع کنید.</string>
+    <string name="ui_loading_the_selected_voice_please_wait">در حال بارگذاری صدای انتخاب‌شده؛ لطفاً صبر کنید.</string>
+    <string name="ui_tap_the_connection_button_above_and_start">دکمه اتصال بالا را بزنید و Shizuku را با عیب‌یابی بی‌سیم راه‌اندازی کنید.</string>
+    <string name="ui_the_start_button_will_request_shizuku_access">دکمه شروع، درخواست دسترسی Shizuku را نمایش می‌دهد.</string>
+    <string name="ui_stop_virtual_mic">توقف میکروفون مجازی</string>
+    <string name="ui_processing_ms_ms_block_skipped_inputs_capture">پردازش %1$s میلی‌ثانیه / بازه ۲۷۰ میلی‌ثانیه
+ورودی‌های ردشده: %2$s
+با پایان ورودی، دریافت صدا متوقف می‌شود و تا ورودی بعدی منتظر می‌ماند.</string>
+    <string name="ui_start_shizuku_using_wireless_debugging">Shizuku را با عیب‌یابی بی‌سیم راه‌اندازی کنید.</string>
+    <string name="ui_allow_voice_studio_in_shizuku_s_authorized">اجازه Voice Studio را در فهرست برنامه‌های مجاز Shizuku فعال کنید.</string>
+    <string name="ui_stop_the_existing_live_conversion_first">ابتدا تبدیل زنده فعلی را متوقف کنید.</string>
+    <string name="ui_could_not_start_2">شروع ممکن نشد.</string>
+    <string name="ui_virtual_microphone_is_off">میکروفون مجازی خاموش است.</string>
+    <string name="ui_start_shizuku_using_wireless_debugging_2">Shizuku را با عیب‌یابی بی‌سیم راه‌اندازی کنید.</string>
+    <string name="ui_preparing_the_microphone_with_shizuku">در حال آماده‌سازی میکروفون با Shizuku…</string>
+    <string name="ui_shizuku_disconnected">اتصال Shizuku قطع شد.</string>
+    <string name="ui_shizuku_service_connection_timed_out">مهلت اتصال به سرویس Shizuku تمام شد.</string>
+    <string name="ui_could_not_connect_to_the_shizuku_service">اتصال به سرویس Shizuku ممکن نشد.</string>
+    <string name="ui_virtual_microphone_is_off_apps_return_to">میکروفون مجازی خاموش است. برنامه‌ها به میکروفون اصلی خود برمی‌گردند.</string>
+    <string name="ui_apps_return_to_their_original_microphone">
+برنامه‌ها به میکروفون اصلی خود برمی‌گردند.</string>
+    <string name="ui_check_the_connection">اتصال را بررسی کنید.</string>
+    <string name="ui_virtual_microphone_is_off_2">میکروفون مجازی خاموش است.</string>
+    <string name="ui_could_not_start_3">شروع ممکن نشد: %1$s</string>
+    <string name="ui_voice_studio_virtual_mic_experiment">Voice Studio · آزمایش میکروفون مجازی</string>
+    <string name="ui_stop_conversion">توقف تبدیل</string>
+    <string name="ui_could_not_start_virtual_mic">شروع میکروفون مجازی ممکن نشد: %1$s</string>
+    <string name="ui_preparing_the_rvc_model">در حال آماده‌سازی مدل RVC…</string>
+    <string name="ui_no_models_available">هیچ مدلی در دسترس نیست</string>
+    <string name="ui_ready_start_a_new_recording_in_the">آماده است. ضبط جدیدی را در برنامه مقصد شروع کنید.
+مدل: %1$s
+تبدیل روی گوشی → میکروفون مجازی</string>
+    <string name="ui_virtual_mic_converting_ms_block_processing_ms">میکروفون مجازی در حال تبدیل · %1$s
+بازه %2$d میلی‌ثانیه / پردازش %3$.0f میلی‌ثانیه
+صف ورودی %4$.0f میلی‌ثانیه · موارد ردشده %5$d
+از برنامه یا اعلان، فرایند را متوقف کنید.</string>
+    <string name="ui_virtual_mic_conversion_ended_processed_blocks_skips">تبدیل میکروفون مجازی پایان یافت.
+بلوک‌های پردازش‌شده %1$s · موارد ردشده %2$s</string>
+    <string name="ui_an_error_occurred_during_conversion">هنگام تبدیل خطایی رخ داد.</string>
+    <string name="ui_conversion_error">خطای تبدیل: %1$s</string>
+    <string name="ui_virtual_mic_conversion_ended">تبدیل میکروفون مجازی پایان یافت.</string>
+    <string name="ui_start_live_conversion_then_sign_in_to">ابتدا تبدیل زنده را شروع کنید، سپس وارد یک وب‌سایت شوید.</string>
+    <string name="ui_clear_all_website_sign_ins_and_stored">همه ورودهای ذخیره‌شده و داده‌های وب‌سایت پاک شوند؟</string>
+    <string name="ui_website_data_cleared_enter_an_address">داده‌های وب‌سایت پاک شدند. یک نشانی وارد کنید.</string>
+    <string name="ui_back_to_conversion_settings">بازگشت به تنظیمات تبدیل</string>
+    <string name="ui_send_your_voice_to_a_website">ارسال صدای شما به یک وب‌سایت</string>
+    <string name="ui_collapse_controls">جمع‌کردن کنترل‌ها</string>
+    <string name="ui_expand_controls">بازکردن کنترل‌ها</string>
+    <string name="ui_https_web_address">https:// · نشانی وب</string>
+    <string name="ui_open_address">بازکردن نشانی</string>
+    <string name="ui_choose_site">انتخاب وب‌سایت</string>
+    <string name="ui_open_website">بازکردن وب‌سایت</string>
+    <string name="ui_desktop_view">نمای دسکتاپ</string>
+    <string name="ui_more">بیشتر</string>
+    <string name="ui_browser_menu">منوی مرورگر</string>
+    <string name="ui_back_2">بازگشت</string>
+    <string name="ui_forward">جلو</string>
+    <string name="ui_reload">بارگذاری دوباره</string>
+    <string name="ui_clear_sign_ins">پاک‌کردن اطلاعات ورود</string>
+    <string name="ui_connect_voice_to_this_site">اتصال صدا به این وب‌سایت</string>
+    <string name="ui_use_an_https_web_address_app_only">از نشانی وب HTTPS استفاده کنید. پیوندهای مخصوص برنامه پشتیبانی نمی‌شوند.</string>
+    <string name="ui_loading_page">در حال بارگذاری صفحه…</string>
+    <string name="ui_sign_in_to_the_site_then_connect">وارد وب‌سایت شوید، سپس صدای تبدیل‌شده را وصل کنید.</string>
+    <string name="ui_browsing_available_call_connection_is_not_ready">مرور وب در دسترس است · اتصال تماس در این صفحه آماده نیست.</string>
+    <string name="ui_could_not_open_page">باز کردن صفحه ممکن نشد: %1$s</string>
+    <string name="ui_the_web_page_closed_return_to_conversion">صفحه وب بسته شد. به تنظیمات تبدیل برگردید و آن را دوباره باز کنید.</string>
+    <string name="ui_desktop_view_2">نمای دسکتاپ ✓</string>
+    <string name="ui_mobile_view">نمای موبایل</string>
+    <string name="ui_enter_a_web_address_starting_with_https">نشانی وبی را وارد کنید که با https:// شروع شود.</string>
+    <string name="ui_web_audio_stopped_reconnect_to_continue">صدای وب متوقف شد. برای ادامه دوباره وصل شوید.</string>
+    <string name="ui_could_not_prepare_web_calling_reload_and">آماده‌سازی تماس وب ممکن نشد. صفحه را دوباره بارگذاری و تلاش کنید.</string>
+    <string name="ui_voice_disconnected_the_site_receives_silence">اتصال صدا قطع شد · وب‌سایت سکوت دریافت می‌کند.</string>
+    <string name="ui_update_android_system_webview_to_enable_web">برای فعال‌شدن تماس وب، Android System WebView را به‌روزرسانی کنید.</string>
+    <string name="ui_start_live_conversion_in_conversion_settings_bypass">تبدیل زنده را در تنظیمات تبدیل شروع کنید. حالت عبور بدون تبدیل قابل اتصال نیست.</string>
+    <string name="ui_this_page_is_not_ready_for_a">این صفحه هنوز برای اتصال تماس آماده نیست.</string>
+    <string name="ui_tap_prepare_call_audio_on_the_web">ابتدا در صفحه وب روی «آماده‌سازی صدای تماس» ضربه بزنید.</string>
+    <string name="ui_web_connection_lost_reconnect_to_continue">اتصال وب قطع شد. برای ادامه دوباره وصل شوید.</string>
+    <string name="ui_live_conversion_stopped_the_web_input_is">تبدیل زنده متوقف شد. ورودی وب اکنون بی‌صداست.</string>
+    <string name="ui_web_audio_did_not_respond_in_time">صدای وب به‌موقع پاسخ نداد. برای ادامه دوباره وصل شوید.</string>
+    <string name="ui_disconnect_voice">قطع اتصال صدا</string>
+    <string name="ui_sending_voice">در حال ارسال صدا</string>
+    <string name="ui_voice_connected">صدا متصل شد</string>
+    <string name="ui_web_calls">تماس‌های وب</string>
+    <string name="ui_browsing_available_update_android_system_webview_for">مرور وب در دسترس است · برای تماس وب، Android System WebView را به‌روزرسانی کنید.</string>
+    <string name="ui_voice_connected_use_headphones_leaving_this_screen">%1$s · صدا متصل است%2$s
+از هدفون استفاده کنید. خروج از این صفحه، اتصال صدا را قطع می‌کند.</string>
+    <string name="ui_sending_call_audio"> · در حال ارسال صدای تماس</string>
+    <string name="ui_join_a_call_on_the_site"> · در وب‌سایت به تماس بپیوندید</string>
+    <string name="ui_voice_disconnected_tap_connect_to_resume">اتصال صدا قطع شده است · برای ادامه، اتصال را بزنید.</string>
+    <string name="ui_record_and_transform_your_voice_on_your">صدای خود را روی گوشی ضبط و تبدیل کنید</string>
+    <string name="ui_settings">تنظیمات</string>
+    <string name="ui_convert_2">تبدیل</string>
+    <string name="ui_live_4">زنده</string>
+    <string name="ui_new_recording">ضبط جدید</string>
+    <string name="ui_tap_the_red_button_to_start_recording">برای شروع ضبط، دکمه قرمز را بزنید.</string>
+    <string name="ui_convert_this_recording">تبدیل این ضبط ←</string>
+    <string name="ui_recordings">ضبط‌ها</string>
+    <string name="ui_tap_to_open_hold_to_delete">برای بازکردن ضربه بزنید · برای حذف نگه دارید</string>
+    <string name="ui_voice_model_2">مدل صدا</string>
+    <string name="ui_pitch_texture">زیر و بمی · بافت صدا</string>
+    <string name="ui_saved_separately_for_each_model">برای هر مدل جداگانه ذخیره می‌شود</string>
+    <string name="ui_raise_or_lower_your_voice_semitones_octave">زیر و بمی صدای خود را بالا یا پایین ببرید · ۱۲ نیم‌پرده = یک اکتاو</string>
+    <string name="ui_lower">−۲۴ بم‌تر</string>
+    <string name="ui_original_3">۰ اصلی</string>
+    <string name="ui_higher">+۲۴ زیرتر</string>
+    <string name="ui_normalize_volume">یکنواخت‌سازی بلندی صدا</string>
+    <string name="ui_boost_quiet_recordings_to_a_suitable_output">بلندی ضبط‌های کم‌صدا را تا سطح خروجی مناسب افزایش می‌دهد.</string>
+    <string name="ui_original_4">اصلی</string>
+    <string name="ui_choose_file">انتخاب فایل</string>
+    <string name="ui_send_a_recording_from_the_record_tab">یک ضبط از زبانه «ضبط» بفرستید یا فایلی انتخاب کنید.</string>
+    <string name="ui_converted_audio">صدای تبدیل‌شده</string>
+    <string name="ui_save">ذخیره</string>
+    <string name="usage_title">راهنمای شروع</string>
+    <string name="shizuku_setup_guide">راهنمای راه‌اندازی Shizuku</string>
+    <string name="app_language">زبان برنامه</string>
+    <string name="language_system_hint">زبان برنامه از تنظیمات زبان سیستم پیروی می‌کند. فارسی، انگلیسی و کره‌ای پشتیبانی می‌شوند. در Android 13 و بالاتر می‌توانید زبان این برنامه را جداگانه انتخاب کنید.</string>
+    <string name="usage_steps">۱. آماده‌سازی مدل‌ها
+مدل‌های مشترک را از بخش تنظیمات دانلود کنید. با مبدل رایانه، یک مدل صدای RVC v2 با نرخ ۴۸ کیلوهرتز و f0 بسازید؛ سپس فایل ZIP آن را وارد کنید یا به گوشی بفرستید.
+
+۲. استفاده بدون Shizuku
+در زبانه «تبدیل»، صدا ضبط یا وارد کنید. برای شنیدن تبدیل زنده، یک صدا انتخاب کنید و با هدفون بخش «زنده» را شروع کنید.
+
+۳. تماس‌های وب · بدون Shizuku
+تبدیل زنده را با حالت عبور خاموش شروع کنید. بخش «تماس‌های وب» را باز کنید، وب‌سایت را انتخاب و وارد آن شوید. در صفحه روی «آماده‌سازی صدای تماس» و سپس «اتصال صدا به این وب‌سایت» بزنید. خودتان در وب‌سایت به تماس بپیوندید. خروج از صفحه وب، ارسال صدا را قطع می‌کند. سازگاری وب‌سایت‌ها آزمایشی است.
+
+۴. برنامه‌های دیگر · نیازمند Shizuku
+Shizuku را نصب و با عیب‌یابی بی‌سیم راه‌اندازی کنید. در صورت نیاز با کد شش‌رقمی اعلان Shizuku جفت‌سازی کنید. به Shizuku برگردید و «شروع» را بزنید؛ نصب‌کردن به‌تنهایی کافی نیست. پس از راه‌اندازی مجدد گوشی، Shizuku را دوباره فعال کنید.
+میکروفون مجازی را باز کنید، اجازه Shizuku، میکروفون و اعلان‌ها را بدهید، مدل را انتخاب و شروع کنید. برنامه مقصد را باز و میکروفون آن را فعال کنید. برنامه می‌تواند بدون مهلت شروع منتظر بماند.
+
+۵. همه برنامه‌ها و پوشه امن
+جایگزینی ورودی همه برنامه‌ها شامل ورودی‌های پشتیبانی‌شده در پوشه امن نیز می‌شود. در حالت نمایه دیگر و انتخاب یک برنامه، ابتدا میکروفون مقصد را در همان نمایه فعال کنید. پوشه امن را خودتان باز کنید. تماس سیم‌کارتی و بلوتوث تأیید نشده‌اند.
+
+۶. توقف
+از صفحه میکروفون مجازی یا اعلان آن، فرایند را متوقف کنید. برنامه‌ها به میکروفون اصلی خود برمی‌گردند؛ تماس آن‌ها قطع نمی‌شود. وقتی ورودی وجود نداشته باشد، دریافت و پردازش صدا متوقف می‌شود.
+
+Shizuku اختیاری است. مجوز مسیردهی آن فقط برای میکروفون مجازی استفاده می‌شود؛ نصب برنامه، دسترسی دائمی سیستمی ایجاد نمی‌کند.</string>
+    <string name="ui_additional_context">بافت صوتیِ پیشین</string>
+    <string name="ui_additional_context_help">صدای قبلی که همراه هر بلوک تحلیل می‌شود (۰ تا ۳ ثانیه). بافت بیشتر ممکن است ثبات صدا را بهتر کند، اما پردازش بیشتری می‌خواهد. این تنظیم میان بخش زنده و میکروفون مجازی مشترک است و از اجرای بعدی اعمال می‌شود.</string>
+    <string name="ui_voice_live_settings">تنظیمات صدا و تبدیل زنده</string>
+    <string name="ui_virtual_settings_help">تنظیمات زیر و بمی، فرمنت، بلندی خروجی و زمان‌بندی برای مدل انتخاب‌شده ذخیره می‌شوند و با بخش زنده مشترک‌اند. تغییرات در اجرای بعدی میکروفون مجازی اعمال می‌شوند. اعمال و راه‌اندازی دوباره، ارسال صدا از میکروفون را برای لحظه‌ای قطع می‌کند.</string>
+    <string name="ui_apply_restart">اعمال و راه‌اندازی دوباره</string>
+    <string name="ui_restart_after_stopping">منتظر بمانید تا میکروفون متوقف شود، سپس آن را دوباره شروع کنید.</string>
+    <string name="ui_live_per_voice_help">بلندی خروجی و تنظیمات زمان‌بندی برای هر صدا جداگانه ذخیره می‌شوند و با تنظیمات میکروفون مجازی همان صدا مشترک‌اند.</string>
+</resources>
